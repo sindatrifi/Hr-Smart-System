@@ -1,0 +1,10 @@
+{
+  "input_json_path": "C:\\Users\\ahmed\\Desktop\\stage\\HR-Platform-microservice-dockerise\\survey-analyse\\employee_questionnaire_responses.json",
+  "model_path": "C:\\Users\\ahmed\\Desktop\\stage\\HR-Platform-microservice-dockerise\\survey-analyse\\xlm_roberta_final",
+  "output_json_path": "C:\\Users\\ahmed\\Desktop\\stage\\HR-Platform-microservice-dockerise\\survey-analyse\\results\\employee_analysis_results.json",
+  "rabbit_url": "amqp://guest:guest@localhost:5672/",
+  "rabbit_queue": "nlp_analysis_queue",
+  "spring_boot_save_url": "http://localhost:8084/nlp/save-results",
+  "spring_boot_push_url": "http://localhost:8084/notifications/external/push"
+
+}

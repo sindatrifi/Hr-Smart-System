@@ -1,0 +1,43 @@
+//Configuration RabbitMQ pour discussion
+package com.example.employeemodule.config;
+
+import org.springframework.amqp.core.Queue;
+import org.springframework.amqp.support.converter.Jackson2JsonMessageConverter;
+import org.springframework.amqp.support.converter.MessageConverter;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.amqp.rabbit.connection.ConnectionFactory;
+import org.springframework.amqp.rabbit.core.RabbitTemplate;
+
+@Configuration
+public class RabbiMQDiscussionConfig {
+
+    public static final String QUEUE = "Discussion_queue";
+
+    @Bean
+    //Queue où le service Employee reçoit les résultats NLP.
+    public Queue discussionResultQueue() {
+        return new Queue("discussion_result_queue", true); 
+        // true = durable (reste après redémarrage)
+    }
+//Configure comment envoyer les messages.
+    @Bean
+    public RabbitTemplate rabbitTemplate(ConnectionFactory connectionFactory,
+                                         MessageConverter discussionJsonMessageConverter) {
+        RabbitTemplate template = new RabbitTemplate(connectionFactory);
+        template.setMessageConverter(discussionJsonMessageConverter);
+        return template;
+    }
+    @Bean(name = "discussionQueue")
+    //Queue des messages envoyés au modèle NLP.
+    public Queue discussionQueue() {
+        return new Queue(QUEUE, true); // durable
+    }
+
+    @Bean(name = "discussionJsonMessageConverter")
+    //Convertit automatiquement Java ⇄ JSON.
+    public MessageConverter discussionJsonMessageConverter() {
+        return new Jackson2JsonMessageConverter();
+    }
+}
+//Ici on prépare toute la communication RabbitMQ entre Employee et NLP Discussion Service.

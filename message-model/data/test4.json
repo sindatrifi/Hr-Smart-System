@@ -1,0 +1,82 @@
+[
+  {
+    "message_id": "msg_043",
+    "timestamp": "2025-07-29T08:05:00Z",
+    "thread_id": "thread_1040",
+    "employee_id": "emp_014",
+    "employee_name": "Hanen Khelifi",
+    "message_text": "Je n’arrive pas à accéder au serveur, quelqu’un peut vérifier les permissions ?"
+  },
+  {
+    "message_id": "msg_044",
+    "timestamp": "2025-07-29T09:00:00Z",
+    "thread_id": "thread_1041",
+    "employee_id": "emp_014",
+    "employee_name": "Hanen Khelifi",
+    "message_text": "Le problème est réglé, merci pour la réactivité !"
+  },
+  {
+    "message_id": "msg_045",
+    "timestamp": "2025-07-29T08:30:00Z",
+    "thread_id": "thread_1042",
+    "employee_id": "emp_015",
+    "employee_name": "Karim Trabelsi",
+    "message_text": "On doit revoir la stratégie de test avant la mise en production."
+  },
+  {
+    "message_id": "msg_046",
+    "timestamp": "2025-07-29T09:25:00Z",
+    "thread_id": "thread_1043",
+    "employee_id": "emp_015",
+    "employee_name": "Karim Trabelsi",
+    "message_text": "Bonne nouvelle, les derniers bugs critiques ont été corrigés !"
+  },
+  {
+    "message_id": "msg_047",
+    "timestamp": "2025-07-29T10:00:00Z",
+    "thread_id": "thread_1044",
+    "employee_id": "emp_016",
+    "employee_name": "Nour Ben Amor",
+    "message_text": "Je ressens un peu de stress avec la charge actuelle, j’espère que ça ira mieux la semaine prochaine."
+  },
+  {
+    "message_id": "msg_048",
+    "timestamp": "2025-07-29T10:20:00Z",
+    "thread_id": "thread_1045",
+    "employee_id": "emp_016",
+    "employee_name": "Nour Ben Amor",
+    "message_text": "Merci pour les encouragements, ça fait plaisir de se sentir soutenue."
+  },
+  {
+    "message_id": "msg_049",
+    "timestamp": "2025-07-29T09:10:00Z",
+    "thread_id": "thread_1046",
+    "employee_id": "emp_017",
+    "employee_name": "Fares Mansour",
+    "message_text": "Le client a validé la maquette finale, on peut lancer la phase suivante."
+  },
+  {
+    "message_id": "msg_050",
+    "timestamp": "2025-07-29T09:55:00Z",
+    "thread_id": "thread_1047",
+    "employee_id": "emp_017",
+    "employee_name": "Fares Mansour",
+    "message_text": "Petit souci avec l’intégration API, je vais le corriger cet après-midi."
+  },
+  {
+    "message_id": "msg_051",
+    "timestamp": "2025-07-29T08:40:00Z",
+    "thread_id": "thread_1048",
+    "employee_id": "emp_018",
+    "employee_name": "Ines Gharbi",
+    "message_text": "Je suis impressionnée par le niveau d’implication de l’équipe cette semaine !"
+  },
+  {
+    "message_id": "msg_052",
+    "timestamp": "2025-07-29T09:40:00Z",
+    "thread_id": "thread_1049",
+    "employee_id": "emp_018",
+    "employee_name": "Ines Gharbi",
+    "message_text": "Pensez à mettre à jour vos tâches dans Jira avant la réunion de fin de sprint."
+  }
+]

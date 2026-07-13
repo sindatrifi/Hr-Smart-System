@@ -1,0 +1,82 @@
+[
+  {
+    "message_id": "msg_053",
+    "timestamp": "2025-07-30T08:10:00Z",
+    "thread_id": "thread_1050",
+    "employee_id": "emp_014",
+    "employee_name": "Hanen Khelifi",
+    "message_text": "L’application mobile semble lente ce matin, quelqu’un peut confirmer ?"
+  },
+  {
+    "message_id": "msg_054",
+    "timestamp": "2025-07-30T09:02:00Z",
+    "thread_id": "thread_1051",
+    "employee_id": "emp_014",
+    "employee_name": "Hanen Khelifi",
+    "message_text": "Problème identifié ! C’était lié au cache, tout est redevenu normal."
+  },
+  {
+    "message_id": "msg_055",
+    "timestamp": "2025-07-30T08:45:00Z",
+    "thread_id": "thread_1052",
+    "employee_id": "emp_015",
+    "employee_name": "Karim Trabelsi",
+    "message_text": "Je pense qu’on doit organiser un quick meeting pour clarifier les priorités de la semaine."
+  },
+  {
+    "message_id": "msg_056",
+    "timestamp": "2025-07-30T09:30:00Z",
+    "thread_id": "thread_1053",
+    "employee_id": "emp_015",
+    "employee_name": "Karim Trabelsi",
+    "message_text": "Merci pour la réunion, ça a éclairci plusieurs points importants."
+  },
+  {
+    "message_id": "msg_057",
+    "timestamp": "2025-07-30T10:05:00Z",
+    "thread_id": "thread_1054",
+    "employee_id": "emp_016",
+    "employee_name": "Nour Ben Amor",
+    "message_text": "J’ai un peu de mal avec la nouvelle fonctionnalité, si quelqu’un est dispo pour m’aider ?"
+  },
+  {
+    "message_id": "msg_058",
+    "timestamp": "2025-07-30T10:25:00Z",
+    "thread_id": "thread_1055",
+    "employee_id": "emp_016",
+    "employee_name": "Nour Ben Amor",
+    "message_text": "Merci pour le coup de main ! Maintenant c’est beaucoup plus clair."
+  },
+  {
+    "message_id": "msg_059",
+    "timestamp": "2025-07-30T09:15:00Z",
+    "thread_id": "thread_1056",
+    "employee_id": "emp_017",
+    "employee_name": "Fares Mansour",
+    "message_text": "Le client a envoyé les nouvelles spécifications, je vous les partage dans le canal."
+  },
+  {
+    "message_id": "msg_060",
+    "timestamp": "2025-07-30T09:50:00Z",
+    "thread_id": "thread_1057",
+    "employee_id": "emp_017",
+    "employee_name": "Fares Mansour",
+    "message_text": "Une incohérence détectée dans les specs, je vais vérifier avec le client."
+  },
+  {
+    "message_id": "msg_061",
+    "timestamp": "2025-07-30T08:50:00Z",
+    "thread_id": "thread_1058",
+    "employee_id": "emp_018",
+    "employee_name": "Ines Gharbi",
+    "message_text": "Bravo à tous pour la présentation d’hier, le management était vraiment satisfait."
+  },
+  {
+    "message_id": "msg_062",
+    "timestamp": "2025-07-30T09:45:00Z",
+    "thread_id": "thread_1059",
+    "employee_id": "emp_018",
+    "employee_name": "Ines Gharbi",
+    "message_text": "N’oubliez pas de mettre à jour vos points avant la daily."
+  }
+]
